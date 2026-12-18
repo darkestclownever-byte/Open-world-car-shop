@@ -28,7 +28,16 @@ jobs:
         env:
           OFFSET: ${{ inputs.start || '0' }}
           LIMIT: ${{ inputs.limit || '20' }}
-        run: python3 scripts/download_mint_buildings.py --download --start "$OFFSET" --limit "$LIMIT"
+        run: |
+          set +e
+          python3 scripts/download_mint_buildings.py --download --start "$OFFSET" --limit "$LIMIT" > mint-run.log 2>&1
+          status=$?
+          cat mint-run.log
+          cat mint-run.log >> "$GITHUB_STEP_SUMMARY"
+          if [ "$status" -ne 0 ]; then
+            echo "::error::$(tail -n 1 mint-run.log | cut -c1-500)"
+          fi
+          exit "$status"
       - name: Upload staged models and report
         if: always()
         uses: actions/upload-artifact@v4
