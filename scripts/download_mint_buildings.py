@@ -37,10 +37,9 @@ def safe_url(url):
 
 class MintRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        try:
-            safe_url(newurl)
-        except ValueError as exc:
-            raise ValueError('Blocked redirect host: ' + (urlparse(newurl).hostname or '<none>')) from exc
+        p = urlparse(newurl)
+        if p.scheme != 'https' or p.hostname not in ('mint.gg', 'cdn.mint.gg') or p.username or p.password or p.port not in (None, 443):
+            raise ValueError('Blocked redirect host: ' + (p.hostname or '<none>'))
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
@@ -50,7 +49,9 @@ OPENER = build_opener(MintRedirect())
 def read_url(url, max_bytes=MAX_JSON):
     safe_url(url)
     with OPENER.open(Request(url, headers=HEADERS), timeout=60) as resp:
-        safe_url(resp.geturl())
+        final = urlparse(resp.geturl())
+        if final.scheme != 'https' or final.hostname not in ('mint.gg', 'cdn.mint.gg'):
+            raise ValueError('Untrusted final host')
         data = resp.read(max_bytes + 1)
     if len(data) > max_bytes:
         raise ValueError('Response exceeds safety limit')
