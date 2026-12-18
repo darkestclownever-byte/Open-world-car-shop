@@ -1,0 +1,52 @@
+name: Audit downloaded Mint candidates
+on:
+  push:
+    branches: ['arena/f07d8afa-open-world-car-shop']
+    paths: ['.github/workflows/audit-mint-download.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download previous candidate artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: mint-building-candidates-all
+          run-id: 50383994294
+          github-token: ${{ github.token }}
+          path: candidates
+      - name: Check actual files and print candidate details
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, pathlib, hashlib, struct, collections, re, os
+          root=pathlib.Path('candidates')
+          data=json.loads((root/'manifest.json').read_text())
+          plan=json.loads((root/'plan.json').read_text())
+          counts=collections.Counter(); flagged=[]; errors=[]; seen={}
+          for item in data['assets']:
+              slug=item['slug']; category=item['category']; p=root/item['path']; counts[category]+=1
+              try:
+                  raw=p.read_bytes()
+                  if hashlib.sha256(raw).hexdigest()!=item['sha256']: errors.append(slug+': checksum mismatch')
+                  if raw[:4]!=b'glTF' or struct.unpack_from('<I',raw,8)[0]!=len(raw): errors.append(slug+': invalid GLB header')
+                  if item.get('license')!='CC0-1.0': errors.append(slug+': unexpected license')
+                  if item['sha256'] in seen: errors.append(slug+': duplicate bytes')
+                  seen[item['sha256']]=slug
+              except Exception as e: errors.append(slug+': '+str(e))
+              # Names only flag possible problems; this is NOT visual or rights clearance.
+              if re.search(r'facade|storefront|interior|cutaway|door|window|room|ruin|abandoned|destroyed|ancient|medieval|castle|temple|church|hanger|hangar|factory|plant|silo|shed|stall|kiosk|container|diorama|model|miniature|kit|roof|tower|egyptian|african',slug): flagged.append(category+':'+slug)
+          summary='; '.join(f"{k} {counts[k]}/{plan['groups'][k]['target']}" for k in ('houses','shops','apartments','warehouses'))
+          print('::notice::CATEGORY TOTALS '+summary)
+          print('::notice::INTEGRITY '+str(len(data['assets']))+' files; errors '+str(len(errors))+'; distinct hashes '+str(len(seen)))
+          for k in ('houses','shops','apartments','warehouses'):
+              names=[i['slug'] for i in data['assets'] if i['category']==k]
+              for i in range(0,len(names),15): print('::notice::NAMES '+k+' '+', '.join(names[i:i+15]))
+          for i in range(0,len(flagged),10): print('::warning::NEEDS HUMAN REVIEW '+', '.join(flagged[i:i+10]))
+          for e in errors: print('::error::'+e)
+          with open(os.environ['GITHUB_STEP_SUMMARY'],'w') as f:
+              f.write('# Mint candidate audit\n\n'+summary+'\n\nFiles '+str(len(data['assets']))+'; distinct hashes '+str(len(seen))+'; errors '+str(len(errors))+'\n\nFlags: '+', '.join(flagged)+'\n')
+          if errors: raise SystemExit(1)
+          PY
