@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "105464317829",
+    "project_id": "open-roads-car-empire",
+    "storage_bucket": "open-roads-car-empire.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:105464317829:android:dfbf51b9f956d4c3ff26ec",
+        "android_client_info": {
+          "package_name": "com.ultrahacker.carsale"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "105464317829-c3dap9dcd2pa4q8lm9082t1ejpf2q4bj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJTm1YdwGrn0W3hjpJzmxDGwp92DcjL_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "105464317829-c3dap9dcd2pa4q8lm9082t1ejpf2q4bj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
