@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'scripts/build_polyhaven_landmarks.py'
+      - '.github/workflows/assemble-polyhaven.yml'
   workflow_dispatch:
 permissions:
   contents: write
@@ -26,7 +27,11 @@ jobs:
           sudo apt-get install -y -qq blender
       - name: Assemble selected buildings
         run: |
-          blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build_polyhaven_landmarks.py -- /tmp/polyhaven-models public/models/unique-buildings
+          if ! blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build_polyhaven_landmarks.py -- /tmp/polyhaven-models public/models/unique-buildings > /tmp/blender-build.log 2>&1; then
+            tail -30 /tmp/blender-build.log
+            while IFS= read -r line; do echo "::error::$line"; done < <(tail -20 /tmp/blender-build.log)
+            exit 1
+          fi
           test "$(find public/models/unique-buildings -name '*.glb' | wc -l)" -eq 3
           test "$(du -sm public/models/unique-buildings | cut -f1)" -lt 60
       - name: Commit finished models on current branch
