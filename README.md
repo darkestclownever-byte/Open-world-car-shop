@@ -83,3 +83,15 @@ To get a signed release AAB, configure all four repository Actions secrets (Sett
 - `ANDROID_KEY_PASSWORD`: upload key password.
 
 With no secrets, CI builds an unsigned release bundle. With only some secrets, it fails rather than silently using the wrong key. Keep the upload keystore and passwords private and backed up; do not commit them. Use the **same upload key** for updates to an existing Play app, and enroll in Google Play App Signing as appropriate. The CI workflow does not publish to Google Play, create a developer account, or verify package-name availability. Before a real release, test on physical Android devices, check asset rights and Play policies, and increment `versionCode` for every Play upload. Changing the package ID makes this a different Android app; it will not update installations under the old ID or carry over their app data.
+
+### Firebase App Distribution (manual opt-in)
+
+Register the Android app `com.ultrahacker.carsale` in Firebase and enable App Distribution. In GitHub **Settings → Secrets and variables → Actions**, configure:
+
+- Secret `FIREBASE_SERVICE_ACCOUNT_JSON`: complete service-account JSON with the **Firebase App Distribution Admin** role. Do not commit it or paste it into chat.
+- Variable `FIREBASE_APP_ID`: the Firebase Android App ID (`1:...:android:...`), not the package name.
+- Variable `FIREBASE_TESTER_GROUPS`: comma-separated aliases of groups already created in Firebase, e.g. `qa-team`.
+
+Go to **Actions → Build Android app → Run workflow**, select the branch and check **Upload APK to Firebase App Distribution testers**. Enter optional release notes. The workflow builds the APK and uploads it only when this box is checked; normal pushes and pull requests never distribute to testers. A service-account file is created privately in runner temporary storage and removed after upload. `google-services.json` is not required for App Distribution alone; Firebase SDK features are a separate integration. If other Firebase SDKs are added, their Android config belongs at `android/app/google-services.json` and should match the package ID.
+
+If all four Android signing secrets listed above are set, the workflow distributes the signed release APK and also uploads it as an artifact. Otherwise it distributes a debug APK. Hosted runners generate a fresh debug key, so testers may need to uninstall a previous debug build before installing another; use the same release signing key for consistent updates. A successful upload depends on valid Firebase permissions, registered app, group aliases and signing configuration; the workflow does not publish to Google Play.
