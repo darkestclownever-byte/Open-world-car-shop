@@ -1,0 +1,3 @@
+Three authored assemblies from Poly Haven modular_urban_apartments_facade and modular_factory_facade, by James Ray Cock / Poly Haven, CC0 1.0: https://polyhaven.com/license .
+Sources: https://polyhaven.com/a/modular_urban_apartments_facade and https://polyhaven.com/a/modular_factory_facade .
+Adapted: selected modules combined with new massing/roof meshes; textures resized to at most 512px and exported as GLB.
