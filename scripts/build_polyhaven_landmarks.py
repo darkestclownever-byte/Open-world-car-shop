@@ -78,6 +78,7 @@ def build(design):
  for image in bpy.data.images:
   if image.source=='FILE' and image.size[0]>512 and image.size[1]>512:
    image.scale(512,512);image.pack()
+ bpy.ops.object.select_all(action='SELECT')
  bpy.ops.export_scene.gltf(filepath=str(out/(design['id']+'.glb')),export_format='GLB',use_selection=True,export_apply=True)
  print('EXPORTED',design['id'])
 
