@@ -1,0 +1,10 @@
+Traffic roster source and licence information
+
+ind-aro_k10, ind-saffron_120, ind-vega_120, ind-breeze_150, ind-terra_150d, ind-exec_sedan, ind-sport_sedan, ind-grand_tourer, ind-limo, ind-muscle, ind-supercar, ind-classic_coupe: models by Vinish.Dev, CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ , https://vinish.dev/free-3d-models/realistic-cars ; obtained from https://github.com/Gyrusk/Car-Game/blob/main/CREDITS.md (git tree d4366c77438db0c772fe837ed32e73c2b222a5f2). Gyrusk mirrored them to right-hand-drive and added fictional Indian plates, removed some accessories; we simplified meshes and resized textures using glTF-Transform. They are original fictional designs, not licensed manufacturer replicas. Five were selected from Indian-market-inspired vehicles, the rest are generic designs with Indian plates.
+
+mint-blue-hatchback-car, mint-blue-pickup-truck, mint-classic-indian-sedan-car, mint-compact-suv, mint-green-off-road-4x4, mint-modern-muscle-car, mint-realistic-modern-car, mint-red-sports-car, mint-silver-city-car, mint-supercar: by Mint, CC0 1.0, https://mint.gg/free-3d-models/ , obtained via https://github.com/Gyrusk/Car-Game/blob/main/CREDITS.md ; simplified and resized by us. Mint originals are AI-generated; these are generic stand-ins, not named manufacturer cars.
+
+car-sedan2-lo, car-hatch-lo, car-van-lo, car-police: Innerscene, CC0, processed by https://github.com/mohammedemara48-code/police-command/blob/main/CREDITS.md .
+concept-car: Car Concept © 2024 Darmstadt Graphics Group GmbH, model/textures Eric Chadwick, CC BY 4.0, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept ; simplified. Khronos logos are trademarks.
+street_coupe_dengo, street_minivan_pudim, rally_suv_caatinga: Kayque Rotondo, CC0, https://github.com/kayquer/rally-cars-low-poly-3d-models (RALLY-LICENSE.txt). These last three are stylized low-poly.
+Other previously bundled Kayque files remain in this folder for existing saves, but are not in the traffic roster.

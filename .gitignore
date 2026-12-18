@@ -1,0 +1,15 @@
+node_modules/
+dist/
+android/.gradle/
+android/**/build/
+android/local.properties
+.DS_Store
+
+# Never commit release signing keys or credentials
+*.jks
+*.keystore
+*.p12
+*.pfx
+
+# Local tools and downloads
+.cache/

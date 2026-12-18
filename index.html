@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#12201b" />
+  <title>Open Roads: Car Empire</title>
+</head>
+<body>
+  <div id="game"></div>
+  <div class="hud">
+    <div class="brand"><span class="brand-icon">✦</span><div><b>OPEN ROADS</b><small>CAR SHOP • पहाड़ी सफ़र</small></div></div>
+    <div class="stats"><span>₹ <b id="money">12,500</b></span><span>🚘 <b id="speed">0</b> km/h</span><span>🔧 <b id="car-health">100</b>%</span></div>
+    <div class="mission"><i></i><div><b id="mission-title">पहला ग्राहक: कार सर्विस</b><small id="mission-sub">SHOP खोलकर ग्राहक की कार ठीक करें</small></div></div>
+    <div class="toast" id="toast">स्टार्ट करने के लिए गैस दबाएँ</div>
+    <button type="button" class="map-card" id="open-world-map" aria-label="देश का नक्शा खोलें"><canvas id="minimap" width="160" height="160"></canvas><span id="place-name">GREEN VALLEY</span></button>
+  </div>
+  <div class="controls" aria-label="चलने और ड्राइविंग के नियंत्रण">
+    <div class="steering"><button class="control" data-key="left" aria-label="बाएँ मुड़ें">◀</button><button class="control" data-key="right" aria-label="दाएँ मुड़ें">▶</button></div>
+    <div class="pedals"><button class="control brake" data-key="brake">BRAKE</button><button class="control gas" data-key="gas"><span>▲</span><small>GAS</small></button></div>
+  </div>
+  <button id="vehicle-toggle" class="vehicle-toggle" aria-label="कार से उतरें या कार में बैठें">🚶 उतरें</button>
+  <button id="sound-toggle" class="sound-toggle" aria-label="आवाज़ बंद करें">🔊</button>
+  <div class="interaction" id="interaction">पास जाकर <b>SHOP</b> बटन दबाएँ</div>
+  <button class="shop-button" id="shop-button">SHOP</button>
+  <div class="shop-panel open" id="shop-panel" role="dialog" aria-label="कार शॉप"><button class="close" id="close-shop" aria-label="बंद करके ड्राइव करें">×</button><p class="eyebrow">GREEN VALLEY AUTO</p><h1>आप अपनी कार शॉप पर हैं</h1><p id="shop-message">पहला ग्राहक इंतज़ार कर रहा है। उसकी कार की सर्विस करके ₹250 कमाएँ, फिर सड़क पर निकलें।</p><div class="shop-grid"><div><span>👤</span><b>पहला ग्राहक</b><small>कार सर्विस • ₹250</small></div><div><span>🚘</span><b>ड्राइव करें</b><small>GAS दबाकर आगे बढ़ें</small></div></div><button class="service-button" id="service-customer">ग्राहक की कार ठीक करें · ₹250</button><button class="service-button" id="open-workshop">🏭 वर्कशॉप में जाएँ (पैदल)</button><button class="service-button" id="open-business">🏢 ऑफिस / गैरेज</button><button class="start-button" id="start-game">ड्राइव शुरू करें <span>→</span></button><button class="reset-button" id="reset-game">नई शुरुआत</button></div>
+  <div id="impact-flash" class="impact-flash" aria-hidden="true"></div>
+  <button id="parking-nearby" class="parking-nearby" hidden>🅿 पार्क करें</button>
+  <section id="parking-panel" class="business-panel" role="dialog" aria-modal="true" aria-label="पार्किंग बे" hidden><div class="business-content"><header><div><p class="eyebrow">PARKING</p><h2 id="parking-title">पार्किंग बे</h2></div><button id="close-parking" class="map-close" aria-label="बंद करें">×</button></header><p id="parking-message" role="status"></p><div id="parking-bays"></div><p class="business-note">कार स्वयं बे की लाइन के बीच चलाकर रोकें, फिर बे दर्ज करें। जगह छोड़ने पर बे खाली होगा।</p></div></section>
+  <div id="workshop-controls" class="workshop-controls" hidden><label>लिफ्ट पर बे <select id="workshop-bay" aria-label="वर्कशॉप बे चुनें"></select></label><div><button id="lift-toggle">⬆ लिफ्ट ऊपर</button><button id="workshop-diagnose">🔍 जाँच</button><button id="workshop-tools">🔧 टूल्स / मरम्मत</button></div><button id="service-step" hidden>🔧 पुराना पार्ट निकालें</button><button id="cancel-service" hidden>काम रद्द करें</button><p id="workshop-status" role="status"></p></div>
+  <button id="property-nearby" class="business-nearby property-nearby" hidden></button><button id="exit-interior" class="business-nearby" hidden>🚪 बाहर जाएँ</button><button id="interior-office" class="business-nearby interior-office" hidden>🔧 गैरेज मेन्यू</button>
+  <button id="business-nearby" class="business-nearby" hidden></button>
+  <section id="business-panel" class="business-panel" role="dialog" aria-modal="true" aria-label="कार कारोबार" hidden>
+    <div class="business-content"><header><div><p class="eyebrow">OPEN ROADS • कारोबार</p><h2 id="business-title">गैरेज</h2></div><button id="close-business" class="map-close" aria-label="बंद करें">×</button></header>
+      <p id="business-summary"></p><div id="business-tabs" class="business-tabs"></div><p id="business-message" role="status"></p><div id="business-items"></div><p class="business-note">खरीदी कार साइट पर मिलेगी। उसे चलाकर गैरेज लाएँ; उसके बाद मरम्मत और बिक्री करें। खरीदी संपत्तियाँ बैंगनी मिनीमैप निशान पर हैं।</p>
+    </div>
+  </section>
+  <section id="world-map" class="world-map" role="dialog" aria-modal="true" aria-label="देश का नक्शा" hidden>
+    <div class="world-map-content"><header><div><p class="eyebrow">OPEN ROADS • 15 × 15 KM</p><h2>देश का नक्शा</h2></div><button id="close-world-map" class="map-close" aria-label="नक्शा बंद करें">×</button></header>
+      <canvas id="world-canvas" width="600" height="600" aria-label="शहर, गाँव, नदी और वर्तमान मिशन का नक्शा"></canvas>
+      <p class="map-legend">🔴 आप &nbsp; 🟡 मिशन &nbsp; 🔵 नदी • नक्शा खुला रहने पर खेल रुका रहेगा</p>
+      <h3>जगहें देखें <small>• परीक्षण के लिए सीधे जाएँ</small></h3><div id="place-list" class="place-list"></div>
+    </div>
+  </section>
+  <a class="credits-link" href="/models/realistic/CREDITS.txt" target="_blank" rel="noopener">Asset credits</a>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
