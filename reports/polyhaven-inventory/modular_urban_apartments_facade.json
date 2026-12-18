@@ -1,0 +1,2115 @@
+{
+  "file": "modular_urban_apartments_facade_1k.blend",
+  "blender_version": "5.0.1",
+  "total_objects": 147,
+  "mesh_objects": 147,
+  "unique_mesh_datablocks": 147,
+  "material_count": 5,
+  "objects": [
+    {
+      "object": "base_angled_large_01",
+      "mesh": "Cube.291",
+      "vertices": 25,
+      "triangles": 32,
+      "dimensions": [
+        3.2,
+        3.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_angled_small_01",
+      "mesh": "Cube.292",
+      "vertices": 25,
+      "triangles": 32,
+      "dimensions": [
+        2.2,
+        2.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_corner_large_01",
+      "mesh": "Cube.312",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.2,
+        3.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_corner_large_02",
+      "mesh": "Cube.311",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_corner_small_01",
+      "mesh": "Cube.058",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.2,
+        2.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_corner_small_02",
+      "mesh": "Cube.057",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_end_01",
+      "mesh": "Cube.003",
+      "vertices": 13,
+      "triangles": 14,
+      "dimensions": [
+        0.2,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_end_02",
+      "mesh": "Cube.114",
+      "vertices": 13,
+      "triangles": 14,
+      "dimensions": [
+        0.2,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_01",
+      "mesh": "Cube.290",
+      "vertices": 10,
+      "triangles": 8,
+      "dimensions": [
+        3.0,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_end_01",
+      "mesh": "Cube.092",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        0.14,
+        0.14,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_end_02",
+      "mesh": "Cube.497",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        0.14,
+        0.14,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_pier_angled_01",
+      "mesh": "Plane.076",
+      "vertices": 40,
+      "triangles": 56,
+      "dimensions": [
+        0.497,
+        0.277,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_pier_corner_01",
+      "mesh": "Plane.077",
+      "vertices": 40,
+      "triangles": 56,
+      "dimensions": [
+        0.35,
+        0.35,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_pier_corner_02",
+      "mesh": "Plane.001",
+      "vertices": 40,
+      "triangles": 56,
+      "dimensions": [
+        0.35,
+        0.35,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_pier_standard_01",
+      "mesh": "Plane.078",
+      "vertices": 32,
+      "triangles": 42,
+      "dimensions": [
+        0.35,
+        0.1,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_angled_large_01",
+      "mesh": "Cube.294",
+      "vertices": 50,
+      "triangles": 72,
+      "dimensions": [
+        3.04,
+        3.04,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_angled_small_01",
+      "mesh": "Cube.295",
+      "vertices": 50,
+      "triangles": 72,
+      "dimensions": [
+        2.04,
+        2.04,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_corner_large_01",
+      "mesh": "Cube.061",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        3.04,
+        3.04,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_corner_large_02",
+      "mesh": "Cube.066",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_corner_small_01",
+      "mesh": "Cube.067",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        2.04,
+        2.04,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_corner_small_02",
+      "mesh": "Cube.068",
+      "vertices": 30,
+      "triangles": 36,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice_standard_standard_01",
+      "mesh": "Cube.293",
+      "vertices": 20,
+      "triangles": 18,
+      "dimensions": [
+        3.0,
+        0.04,
+        0.2
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_end_01",
+      "mesh": "Cube.091",
+      "vertices": 213,
+      "triangles": 316,
+      "dimensions": [
+        0.43,
+        0.43,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_end_02",
+      "mesh": "Cube.052",
+      "vertices": 213,
+      "triangles": 316,
+      "dimensions": [
+        0.43,
+        0.43,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_pier_angled_01",
+      "mesh": "Cube.082",
+      "vertices": 109,
+      "triangles": 214,
+      "dimensions": [
+        1.072,
+        0.826,
+        0.835
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_pier_corner_01",
+      "mesh": "Cube.080",
+      "vertices": 109,
+      "triangles": 214,
+      "dimensions": [
+        0.855,
+        0.855,
+        0.835
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_pier_corner_02",
+      "mesh": "Cube.012",
+      "vertices": 113,
+      "triangles": 222,
+      "dimensions": [
+        0.63,
+        0.63,
+        0.835
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_pier_pedestal_01",
+      "mesh": "Cube.034",
+      "vertices": 110,
+      "triangles": 216,
+      "dimensions": [
+        0.71,
+        0.525,
+        0.835
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_angled_large_01",
+      "mesh": "Cube.024",
+      "vertices": 808,
+      "triangles": 1236,
+      "dimensions": [
+        3.33,
+        3.33,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_angled_small_01",
+      "mesh": "Cube.044",
+      "vertices": 610,
+      "triangles": 930,
+      "dimensions": [
+        2.33,
+        2.33,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_large_01",
+      "mesh": "Cube.304",
+      "vertices": 1011,
+      "triangles": 1568,
+      "dimensions": [
+        3.33,
+        3.33,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_large_02",
+      "mesh": "Cube.307",
+      "vertices": 938,
+      "triangles": 1422,
+      "dimensions": [
+        3.1,
+        3.1,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_small_01",
+      "mesh": "Cube.069",
+      "vertices": 747,
+      "triangles": 1160,
+      "dimensions": [
+        2.33,
+        2.33,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_small_02",
+      "mesh": "Cube.070",
+      "vertices": 674,
+      "triangles": 1014,
+      "dimensions": [
+        2.1,
+        2.1,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "crown_standard_standard_01",
+      "mesh": "Cube.029",
+      "vertices": 470,
+      "triangles": 684,
+      "dimensions": [
+        3.0,
+        0.43,
+        0.75
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_02"
+      ]
+    },
+    {
+      "object": "dado_door_angled_large_01",
+      "mesh": "Cube.486",
+      "vertices": 30,
+      "triangles": 32,
+      "dimensions": [
+        3.04,
+        3.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_angled_small_01",
+      "mesh": "Cube.493",
+      "vertices": 30,
+      "triangles": 32,
+      "dimensions": [
+        2.04,
+        2.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_centered_large_01",
+      "mesh": "Cube.484",
+      "vertices": 40,
+      "triangles": 48,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_centered_small_01",
+      "mesh": "Cube.487",
+      "vertices": 40,
+      "triangles": 48,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_centered_small_02",
+      "mesh": "Cube.255",
+      "vertices": 40,
+      "triangles": 48,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_offset_small_01",
+      "mesh": "Cube.275",
+      "vertices": 35,
+      "triangles": 40,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_offset_small_02",
+      "mesh": "Cube.276",
+      "vertices": 35,
+      "triangles": 40,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_window_small_01",
+      "mesh": "Cube.278",
+      "vertices": 30,
+      "triangles": 32,
+      "dimensions": [
+        3.0,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_end_01",
+      "mesh": "Cube.105",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        0.14,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_end_02",
+      "mesh": "Cube.097",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        0.14,
+        0.08,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_angled_01",
+      "mesh": "Plane.073",
+      "vertices": 46,
+      "triangles": 68,
+      "dimensions": [
+        0.57,
+        0.349,
+        0.54
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_corner_01",
+      "mesh": "Plane.074",
+      "vertices": 46,
+      "triangles": 68,
+      "dimensions": [
+        0.41,
+        0.41,
+        0.54
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_corner_02",
+      "mesh": "Plane.005",
+      "vertices": 46,
+      "triangles": 68,
+      "dimensions": [
+        0.38,
+        0.38,
+        0.54
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_pedestal_01",
+      "mesh": "Plane.075",
+      "vertices": 36,
+      "triangles": 50,
+      "dimensions": [
+        0.4,
+        0.13,
+        0.54
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_angled_large_01",
+      "mesh": "Cube.297",
+      "vertices": 25,
+      "triangles": 32,
+      "dimensions": [
+        3.04,
+        3.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_angled_small_01",
+      "mesh": "Cube.298",
+      "vertices": 20,
+      "triangles": 24,
+      "dimensions": [
+        2.04,
+        2.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_large_01",
+      "mesh": "Cube.004",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.04,
+        3.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_large_02",
+      "mesh": "Cube.005",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_small_01",
+      "mesh": "Cube.059",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.04,
+        2.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_small_02",
+      "mesh": "Cube.060",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_standard_01",
+      "mesh": "Cube.296",
+      "vertices": 10,
+      "triangles": 8,
+      "dimensions": [
+        3.0,
+        0.04,
+        0.5
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "door_angled_large_01",
+      "mesh": "Cube.175",
+      "vertices": 1014,
+      "triangles": 1711,
+      "dimensions": [
+        1.779,
+        1.779,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_angled_small_01",
+      "mesh": "Cube.118",
+      "vertices": 809,
+      "triangles": 1360,
+      "dimensions": [
+        1.355,
+        1.355,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_centered_large_01",
+      "mesh": "Cube.170",
+      "vertices": 1014,
+      "triangles": 1711,
+      "dimensions": [
+        2.08,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_centered_small_01",
+      "mesh": "Cube.113",
+      "vertices": 809,
+      "triangles": 1360,
+      "dimensions": [
+        1.48,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_centered_small_02",
+      "mesh": "Cube.106",
+      "vertices": 465,
+      "triangles": 790,
+      "dimensions": [
+        1.12,
+        0.23,
+        2.26
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects"
+      ]
+    },
+    {
+      "object": "door_offset_small_01",
+      "mesh": "Cube.008",
+      "vertices": 465,
+      "triangles": 790,
+      "dimensions": [
+        1.12,
+        0.23,
+        2.26
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects"
+      ]
+    },
+    {
+      "object": "door_offset_small_02",
+      "mesh": "Cube.093",
+      "vertices": 465,
+      "triangles": 790,
+      "dimensions": [
+        1.12,
+        0.23,
+        2.26
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects"
+      ]
+    },
+    {
+      "object": "door_offset_small_03",
+      "mesh": "Cube.074",
+      "vertices": 809,
+      "triangles": 1360,
+      "dimensions": [
+        1.48,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_offset_small_04",
+      "mesh": "Cube.073",
+      "vertices": 809,
+      "triangles": 1360,
+      "dimensions": [
+        1.48,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_01",
+      "mesh": "Cube.161",
+      "vertices": 972,
+      "triangles": 1637,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_010",
+      "mesh": "Cube.146",
+      "vertices": 717,
+      "triangles": 1195,
+      "dimensions": [
+        2.48,
+        0.255,
+        2.26
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "door_window_small_011",
+      "mesh": "Cube.196",
+      "vertices": 1061,
+      "triangles": 1765,
+      "dimensions": [
+        2.66,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "door_window_small_012",
+      "mesh": "Cube.180",
+      "vertices": 1061,
+      "triangles": 1765,
+      "dimensions": [
+        2.66,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "door_window_small_02",
+      "mesh": "Cube.145",
+      "vertices": 972,
+      "triangles": 1637,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_03",
+      "mesh": "Cube.194",
+      "vertices": 1316,
+      "triangles": 2207,
+      "dimensions": [
+        2.8,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_04",
+      "mesh": "Cube.179",
+      "vertices": 1316,
+      "triangles": 2207,
+      "dimensions": [
+        2.8,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_05",
+      "mesh": "Cube.162",
+      "vertices": 963,
+      "triangles": 1597,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_06",
+      "mesh": "Cube.144",
+      "vertices": 963,
+      "triangles": 1597,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_07",
+      "mesh": "Cube.195",
+      "vertices": 1307,
+      "triangles": 2167,
+      "dimensions": [
+        2.8,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_08",
+      "mesh": "Cube.178",
+      "vertices": 1307,
+      "triangles": 2167,
+      "dimensions": [
+        2.8,
+        0.44,
+        2.81
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_09",
+      "mesh": "Cube.163",
+      "vertices": 717,
+      "triangles": 1195,
+      "dimensions": [
+        2.48,
+        0.255,
+        2.26
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "wall_door_angled_large_01",
+      "mesh": "Cube.033",
+      "vertices": 706,
+      "triangles": 1242,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_angled_small_01",
+      "mesh": "Cube.031",
+      "vertices": 578,
+      "triangles": 1008,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_centered_large_01",
+      "mesh": "Cube.028",
+      "vertices": 352,
+      "triangles": 564,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_centered_small_01",
+      "mesh": "Cube.200",
+      "vertices": 478,
+      "triangles": 816,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_centered_small_02",
+      "mesh": "Cube.201",
+      "vertices": 508,
+      "triangles": 880,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_offset_small_01",
+      "mesh": "Cube.226",
+      "vertices": 508,
+      "triangles": 880,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_offset_small_02",
+      "mesh": "Cube.229",
+      "vertices": 508,
+      "triangles": 880,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_offset_small_03",
+      "mesh": "Cube.072",
+      "vertices": 478,
+      "triangles": 816,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_offset_small_04",
+      "mesh": "Cube.071",
+      "vertices": 478,
+      "triangles": 816,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_01",
+      "mesh": "Cube.240",
+      "vertices": 424,
+      "triangles": 672,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_010",
+      "mesh": "Cube.230",
+      "vertices": 486,
+      "triangles": 800,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_012",
+      "mesh": "Cube.252",
+      "vertices": 456,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_013",
+      "mesh": "Cube.243",
+      "vertices": 456,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_02",
+      "mesh": "Cube.232",
+      "vertices": 424,
+      "triangles": 672,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_03",
+      "mesh": "Cube.254",
+      "vertices": 394,
+      "triangles": 608,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_04",
+      "mesh": "Cube.245",
+      "vertices": 394,
+      "triangles": 608,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_05",
+      "mesh": "Cube.241",
+      "vertices": 428,
+      "triangles": 672,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_06",
+      "mesh": "Cube.231",
+      "vertices": 428,
+      "triangles": 672,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_07",
+      "mesh": "Cube.253",
+      "vertices": 398,
+      "triangles": 608,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_08",
+      "mesh": "Cube.244",
+      "vertices": 398,
+      "triangles": 608,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_09",
+      "mesh": "Cube.242",
+      "vertices": 486,
+      "triangles": 800,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_pier_angled_01",
+      "mesh": "Plane.023",
+      "vertices": 175,
+      "triangles": 288,
+      "dimensions": [
+        0.373,
+        0.191,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_pier_corner_01",
+      "mesh": "Plane.021",
+      "vertices": 175,
+      "triangles": 288,
+      "dimensions": [
+        0.25,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_pier_corner_02",
+      "mesh": "Plane.002",
+      "vertices": 175,
+      "triangles": 288,
+      "dimensions": [
+        0.3,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_pier_standard_01",
+      "mesh": "Plane.027",
+      "vertices": 125,
+      "triangles": 192,
+      "dimensions": [
+        0.25,
+        0.05,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_angled_large_01",
+      "mesh": "Cube.288",
+      "vertices": 1000,
+      "triangles": 1872,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_angled_small_01",
+      "mesh": "Cube.289",
+      "vertices": 725,
+      "triangles": 1344,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_large_01",
+      "mesh": "Cube.014",
+      "vertices": 1225,
+      "triangles": 2304,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_large_02",
+      "mesh": "Cube.018",
+      "vertices": 1225,
+      "triangles": 2304,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_small_01",
+      "mesh": "Cube.019",
+      "vertices": 825,
+      "triangles": 1536,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_small_02",
+      "mesh": "Cube.048",
+      "vertices": 825,
+      "triangles": 1536,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_standard_standard_01",
+      "mesh": "Cube.287",
+      "vertices": 625,
+      "triangles": 1152,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_angled_large_01",
+      "mesh": "Cube.035",
+      "vertices": 832,
+      "triangles": 1482,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_angled_large_02",
+      "mesh": "Cube.045",
+      "vertices": 832,
+      "triangles": 1482,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_angled_small_01",
+      "mesh": "Cube.036",
+      "vertices": 641,
+      "triangles": 1136,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_angled_small_02",
+      "mesh": "Cube.043",
+      "vertices": 641,
+      "triangles": 1136,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_01",
+      "mesh": "Cube.199",
+      "vertices": 457,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_02",
+      "mesh": "Cube.198",
+      "vertices": 465,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_03",
+      "mesh": "Cube.197",
+      "vertices": 581,
+      "triangles": 992,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_01",
+      "mesh": "Cube.037",
+      "vertices": 445,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_02",
+      "mesh": "Cube.042",
+      "vertices": 445,
+      "triangles": 736,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_03",
+      "mesh": "Cube.077",
+      "vertices": 523,
+      "triangles": 896,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_01",
+      "mesh": "Cube.205",
+      "vertices": 541,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_02",
+      "mesh": "Cube.203",
+      "vertices": 541,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_03",
+      "mesh": "Cube.204",
+      "vertices": 603,
+      "triangles": 1072,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_01",
+      "mesh": "Cube.210",
+      "vertices": 541,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_02",
+      "mesh": "Cube.213",
+      "vertices": 541,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_03",
+      "mesh": "Cube.209",
+      "vertices": 545,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_04",
+      "mesh": "Cube.212",
+      "vertices": 545,
+      "triangles": 944,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_05",
+      "mesh": "Cube.208",
+      "vertices": 603,
+      "triangles": 1072,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_06",
+      "mesh": "Cube.211",
+      "vertices": 603,
+      "triangles": 1072,
+      "dimensions": [
+        3.0,
+        0.18,
+        3.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_plaster"
+      ]
+    },
+    {
+      "object": "window_angled_large_01",
+      "mesh": "Cube.223",
+      "vertices": 840,
+      "triangles": 1408,
+      "dimensions": [
+        1.773,
+        1.773,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_angled_large_02",
+      "mesh": "Cube.123",
+      "vertices": 777,
+      "triangles": 1264,
+      "dimensions": [
+        1.773,
+        1.773,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_angled_small_01",
+      "mesh": "Cube.222",
+      "vertices": 507,
+      "triangles": 847,
+      "dimensions": [
+        1.065,
+        1.065,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_angled_small_02",
+      "mesh": "Cube.107",
+      "vertices": 498,
+      "triangles": 807,
+      "dimensions": [
+        1.065,
+        1.065,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_01",
+      "mesh": "Cube.051",
+      "vertices": 1014,
+      "triangles": 1694,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_02",
+      "mesh": "Cube.049",
+      "vertices": 996,
+      "triangles": 1614,
+      "dimensions": [
+        2.62,
+        0.39,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_03",
+      "mesh": "Cube.054",
+      "vertices": 504,
+      "triangles": 810,
+      "dimensions": [
+        2.34,
+        0.255,
+        1.685
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01",
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_01",
+      "mesh": "Cube.221",
+      "vertices": 840,
+      "triangles": 1408,
+      "dimensions": [
+        2.12,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_02",
+      "mesh": "Cube.132",
+      "vertices": 777,
+      "triangles": 1264,
+      "dimensions": [
+        2.12,
+        0.39,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_03",
+      "mesh": "Cube.062",
+      "vertices": 452,
+      "triangles": 730,
+      "dimensions": [
+        1.74,
+        0.205,
+        1.685
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass",
+        "modular_urban_apartments_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_centered_small_01",
+      "mesh": "Cube.112",
+      "vertices": 507,
+      "triangles": 847,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_02",
+      "mesh": "Cube.111",
+      "vertices": 498,
+      "triangles": 807,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_03",
+      "mesh": "Cube.115",
+      "vertices": 252,
+      "triangles": 405,
+      "dimensions": [
+        0.84,
+        0.255,
+        1.685
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01",
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_01",
+      "mesh": "Cube.064",
+      "vertices": 507,
+      "triangles": 847,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_02",
+      "mesh": "Cube.086",
+      "vertices": 507,
+      "triangles": 847,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.3
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_03",
+      "mesh": "Cube.063",
+      "vertices": 498,
+      "triangles": 807,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_04",
+      "mesh": "Cube.085",
+      "vertices": 498,
+      "triangles": 807,
+      "dimensions": [
+        1.12,
+        0.39,
+        2.0
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_05",
+      "mesh": "Cube.065",
+      "vertices": 252,
+      "triangles": 405,
+      "dimensions": [
+        0.84,
+        0.255,
+        1.685
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01",
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_06",
+      "mesh": "Cube.087",
+      "vertices": 252,
+      "triangles": 405,
+      "dimensions": [
+        0.84,
+        0.255,
+        1.685
+      ],
+      "materials": [
+        "modular_urban_apartments_facade_trim_01",
+        "modular_urban_apartments_facade_objects",
+        "modular_urban_apartments_facade_glass"
+      ]
+    }
+  ],
+  "note": "Mesh object/data counts are not counts of complete, visually unique buildings."
+}

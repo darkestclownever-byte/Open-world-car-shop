@@ -1,0 +1,150 @@
+[
+  {
+    "path": "modular_factory_facade/MANIFEST.json",
+    "bytes": 5348
+  },
+  {
+    "path": "modular_factory_facade/modular_factory_facade_1k.blend",
+    "bytes": 2457480
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_brick_diff_1k.png",
+    "bytes": 2236869
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_brick_disp_1k.png",
+    "bytes": 2222116
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_brick_nor_gl_1k.png",
+    "bytes": 5620433
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_brick_rough_1k.png",
+    "bytes": 2375677
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_doors_diff_1k.png",
+    "bytes": 5447504
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_doors_metal_1k.png",
+    "bytes": 391285
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_doors_nor_gl_1k.png",
+    "bytes": 4485734
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_doors_rough_1k.png",
+    "bytes": 1586977
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_garage_diff_1k.png",
+    "bytes": 5325499
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_garage_metal_1k.png",
+    "bytes": 68723
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_garage_nor_gl_1k.png",
+    "bytes": 4694227
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_garage_rough_1k.png",
+    "bytes": 1569816
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_trim_01_diff_1k.png",
+    "bytes": 6090548
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_trim_01_nor_gl_1k.png",
+    "bytes": 5470617
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_trim_01_rough_1k.png",
+    "bytes": 1836232
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_windows_alpha_1k.png",
+    "bytes": 857712
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_windows_diff_1k.png",
+    "bytes": 5772527
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_windows_nor_gl_1k.png",
+    "bytes": 4727012
+  },
+  {
+    "path": "modular_factory_facade/textures/modular_factory_facade_windows_rough_1k.png",
+    "bytes": 1619107
+  },
+  {
+    "path": "modular_urban_apartments_facade/MANIFEST.json",
+    "bytes": 4341
+  },
+  {
+    "path": "modular_urban_apartments_facade/modular_urban_apartments_facade_1k.blend",
+    "bytes": 1599439
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_alpha_1k.png",
+    "bytes": 62948
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_diff_1k.png",
+    "bytes": 4608891
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_metal_1k.png",
+    "bytes": 18020
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_nor_gl_1k.png",
+    "bytes": 3867088
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_objects_rough_1k.png",
+    "bytes": 1484010
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_diff_1k.png",
+    "bytes": 5174760
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_nor_gl_1k.png",
+    "bytes": 5844309
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_plaster_rough_1k.png",
+    "bytes": 1777411
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_diff_1k.png",
+    "bytes": 5598960
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_nor_gl_1k.png",
+    "bytes": 5259316
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_01_rough_1k.png",
+    "bytes": 1701488
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_diff_1k.png",
+    "bytes": 4230035
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_nor_gl_1k.png",
+    "bytes": 5248519
+  },
+  {
+    "path": "modular_urban_apartments_facade/textures/modular_urban_apartments_facade_trim_02_rough_1k.png",
+    "bytes": 1778685
+  }
+]

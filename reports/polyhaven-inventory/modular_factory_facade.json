@@ -1,0 +1,2770 @@
+{
+  "file": "modular_factory_facade_1k.blend",
+  "blender_version": "5.0.1",
+  "total_objects": 192,
+  "mesh_objects": 192,
+  "unique_mesh_datablocks": 192,
+  "material_count": 6,
+  "objects": [
+    {
+      "object": "base_end_01",
+      "mesh": "Cube.604",
+      "vertices": 13,
+      "triangles": 14,
+      "dimensions": [
+        0.2,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_end_02",
+      "mesh": "Cube.084",
+      "vertices": 13,
+      "triangles": 14,
+      "dimensions": [
+        0.2,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_corner_large_01",
+      "mesh": "Cube.083",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.2,
+        3.2,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_corner_large_02",
+      "mesh": "Cube.038",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_corner_small_01",
+      "mesh": "Cube.010",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.2,
+        2.2,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_corner_small_02",
+      "mesh": "Cube.045",
+      "vertices": 15,
+      "triangles": 16,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "base_standard_standard_01",
+      "mesh": "Cube.596",
+      "vertices": 10,
+      "triangles": 8,
+      "dimensions": [
+        3.0,
+        0.2,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_end_01",
+      "mesh": "Cube.071",
+      "vertices": 37,
+      "triangles": 46,
+      "dimensions": [
+        0.218,
+        0.168,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_end_02",
+      "mesh": "Cube.073",
+      "vertices": 37,
+      "triangles": 46,
+      "dimensions": [
+        0.218,
+        0.168,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_pier_corner_01",
+      "mesh": "Cube.075",
+      "vertices": 87,
+      "triangles": 140,
+      "dimensions": [
+        0.436,
+        0.436,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_pier_corner_02",
+      "mesh": "Cube.066",
+      "vertices": 52,
+      "triangles": 74,
+      "dimensions": [
+        0.368,
+        0.368,
+        0.139
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_pier_standard_01",
+      "mesh": "Cube.053",
+      "vertices": 61,
+      "triangles": 92,
+      "dimensions": [
+        0.436,
+        0.168,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_standard_corner_large_01",
+      "mesh": "Cube.019",
+      "vertices": 65,
+      "triangles": 96,
+      "dimensions": [
+        3.068,
+        3.068,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_standard_corner_large_02",
+      "mesh": "Cube.094",
+      "vertices": 65,
+      "triangles": 96,
+      "dimensions": [
+        3.1,
+        3.1,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_standard_corner_small_01",
+      "mesh": "Cube.097",
+      "vertices": 65,
+      "triangles": 96,
+      "dimensions": [
+        2.068,
+        2.068,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_standard_corner_small_02",
+      "mesh": "Cube.048",
+      "vertices": 65,
+      "triangles": 96,
+      "dimensions": [
+        2.1,
+        2.1,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice01_standard_standard_01",
+      "mesh": "Cube.597",
+      "vertices": 39,
+      "triangles": 48,
+      "dimensions": [
+        3.0,
+        0.168,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_end_01",
+      "mesh": "Cube.030",
+      "vertices": 22,
+      "triangles": 26,
+      "dimensions": [
+        0.173,
+        0.257,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_end_02",
+      "mesh": "Cube.032",
+      "vertices": 22,
+      "triangles": 26,
+      "dimensions": [
+        0.173,
+        0.257,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_pier_corner_01",
+      "mesh": "Cube.848",
+      "vertices": 79,
+      "triangles": 132,
+      "dimensions": [
+        0.369,
+        0.369,
+        0.195
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_pier_corner_02",
+      "mesh": "Cube.846",
+      "vertices": 87,
+      "triangles": 140,
+      "dimensions": [
+        0.415,
+        0.415,
+        0.195
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_pier_standard_01",
+      "mesh": "Cube.841",
+      "vertices": 70,
+      "triangles": 88,
+      "dimensions": [
+        0.369,
+        0.215,
+        0.195
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_standard_corner_large_01",
+      "mesh": "Cube.034",
+      "vertices": 24,
+      "triangles": 28,
+      "dimensions": [
+        3.057,
+        3.057,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_standard_corner_large_02",
+      "mesh": "Cube.039",
+      "vertices": 24,
+      "triangles": 28,
+      "dimensions": [
+        3.116,
+        3.116,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_standard_corner_small_01",
+      "mesh": "Cube.014",
+      "vertices": 24,
+      "triangles": 28,
+      "dimensions": [
+        2.057,
+        2.057,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_standard_corner_small_02",
+      "mesh": "Cube.046",
+      "vertices": 24,
+      "triangles": 28,
+      "dimensions": [
+        2.116,
+        2.116,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice02_standard_standard_01",
+      "mesh": "Cube.598",
+      "vertices": 24,
+      "triangles": 28,
+      "dimensions": [
+        3.0,
+        0.173,
+        0.16
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "cornice03_standard_corner_large_01",
+      "mesh": "Cube.035",
+      "vertices": 82,
+      "triangles": 144,
+      "dimensions": [
+        3.03,
+        3.03,
+        0.125
+      ],
+      "materials": [
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "cornice03_standard_corner_large_02",
+      "mesh": "Cube.041",
+      "vertices": 82,
+      "triangles": 144,
+      "dimensions": [
+        3.176,
+        3.146,
+        0.125
+      ],
+      "materials": [
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "cornice03_standard_corner_small_01",
+      "mesh": "Cube.015",
+      "vertices": 82,
+      "triangles": 144,
+      "dimensions": [
+        2.03,
+        2.03,
+        0.125
+      ],
+      "materials": [
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "cornice03_standard_corner_small_02",
+      "mesh": "Cube.047",
+      "vertices": 82,
+      "triangles": 144,
+      "dimensions": [
+        2.176,
+        2.146,
+        0.125
+      ],
+      "materials": [
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "cornice03_standard_standard_01",
+      "mesh": "Cube.591",
+      "vertices": 82,
+      "triangles": 144,
+      "dimensions": [
+        3.0,
+        0.176,
+        0.125
+      ],
+      "materials": [
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "crown_end_01",
+      "mesh": "Cube.079",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        0.23,
+        0.33,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_end_02",
+      "mesh": "Cube.080",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        0.23,
+        0.33,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_pier_corner_01",
+      "mesh": "Cube.804",
+      "vertices": 137,
+      "triangles": 236,
+      "dimensions": [
+        0.56,
+        0.56,
+        0.323
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_pier_corner_02",
+      "mesh": "Cube.809",
+      "vertices": 81,
+      "triangles": 124,
+      "dimensions": [
+        0.41,
+        0.41,
+        0.323
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_pier_pedestal_01",
+      "mesh": "Cube.843",
+      "vertices": 98,
+      "triangles": 124,
+      "dimensions": [
+        0.56,
+        0.21,
+        0.323
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_large_01",
+      "mesh": "Cube.037",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        3.13,
+        3.13,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_large_02",
+      "mesh": "Cube.043",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_small_01",
+      "mesh": "Cube.031",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        2.13,
+        2.13,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_standard_corner_small_02",
+      "mesh": "Cube.049",
+      "vertices": 48,
+      "triangles": 64,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "crown_standard_standard_01",
+      "mesh": "Cube.599",
+      "vertices": 32,
+      "triangles": 32,
+      "dimensions": [
+        3.0,
+        0.13,
+        0.32
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_door_centered_large_01",
+      "mesh": "Plane.080",
+      "vertices": 46,
+      "triangles": 58,
+      "dimensions": [
+        3.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_door_centered_small_01",
+      "mesh": "Plane.025",
+      "vertices": 46,
+      "triangles": 58,
+      "dimensions": [
+        3.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_door_recessed_large_01",
+      "mesh": "Plane.088",
+      "vertices": 38,
+      "triangles": 46,
+      "dimensions": [
+        3.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_door_recessed_small_01",
+      "mesh": "Plane.017",
+      "vertices": 46,
+      "triangles": 58,
+      "dimensions": [
+        3.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_end_01",
+      "mesh": "Plane.085",
+      "vertices": 19,
+      "triangles": 23,
+      "dimensions": [
+        0.1,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_end_02",
+      "mesh": "Plane.086",
+      "vertices": 19,
+      "triangles": 23,
+      "dimensions": [
+        0.1,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_garage_centered_01",
+      "mesh": "Plane.012",
+      "vertices": 54,
+      "triangles": 70,
+      "dimensions": [
+        6.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_garage_door_01",
+      "mesh": "Plane.008",
+      "vertices": 72,
+      "triangles": 92,
+      "dimensions": [
+        6.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_garage_door_02",
+      "mesh": "Plane.014",
+      "vertices": 72,
+      "triangles": 92,
+      "dimensions": [
+        6.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_garage_double_01",
+      "mesh": "Plane.022",
+      "vertices": 80,
+      "triangles": 104,
+      "dimensions": [
+        9.0,
+        0.46,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_pier_corner_01",
+      "mesh": "Cube.747",
+      "vertices": 36,
+      "triangles": 54,
+      "dimensions": [
+        0.4,
+        0.4,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_corner_02",
+      "mesh": "Cube.742",
+      "vertices": 44,
+      "triangles": 64,
+      "dimensions": [
+        0.43,
+        0.43,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_pier_pedestal_01",
+      "mesh": "Cube.814",
+      "vertices": 32,
+      "triangles": 36,
+      "dimensions": [
+        0.4,
+        0.23,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_large_01",
+      "mesh": "Plane.102",
+      "vertices": 12,
+      "triangles": 12,
+      "dimensions": [
+        3.1,
+        3.1,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_large_02",
+      "mesh": "Plane.006",
+      "vertices": 12,
+      "triangles": 12,
+      "dimensions": [
+        3.0,
+        3.0,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_small_01",
+      "mesh": "Plane.002",
+      "vertices": 12,
+      "triangles": 12,
+      "dimensions": [
+        2.1,
+        2.1,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_standard_corner_small_02",
+      "mesh": "Plane.009",
+      "vertices": 12,
+      "triangles": 12,
+      "dimensions": [
+        2.0,
+        2.0,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "dado_standard_standard_01",
+      "mesh": "Plane.059",
+      "vertices": 8,
+      "triangles": 6,
+      "dimensions": [
+        3.0,
+        0.1,
+        0.55
+      ],
+      "materials": [
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "door_centered_large_01",
+      "mesh": "Cube.539",
+      "vertices": 415,
+      "triangles": 668,
+      "dimensions": [
+        1.8,
+        0.235,
+        2.33
+      ],
+      "materials": [
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "door_centered_small_01",
+      "mesh": "Cube.803",
+      "vertices": 471,
+      "triangles": 708,
+      "dimensions": [
+        1.26,
+        0.235,
+        2.33
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_centered_small_02",
+      "mesh": "Cube.807",
+      "vertices": 355,
+      "triangles": 574,
+      "dimensions": [
+        2.91,
+        0.235,
+        3.211
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_garage_centered_01",
+      "mesh": "Cube.147",
+      "vertices": 412,
+      "triangles": 468,
+      "dimensions": [
+        3.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "door_garage_door_01",
+      "mesh": "Cube.143",
+      "vertices": 971,
+      "triangles": 1314,
+      "dimensions": [
+        5.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_garage_door_02",
+      "mesh": "Cube.141",
+      "vertices": 971,
+      "triangles": 1314,
+      "dimensions": [
+        5.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_garage_double_01",
+      "mesh": "Cube.255",
+      "vertices": 824,
+      "triangles": 936,
+      "dimensions": [
+        7.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage"
+      ]
+    },
+    {
+      "object": "door_recessed_large_01",
+      "mesh": "Plane.093",
+      "vertices": 503,
+      "triangles": 806,
+      "dimensions": [
+        2.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_garage",
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "door_recessed_small_01",
+      "mesh": "Cube.765",
+      "vertices": 559,
+      "triangles": 846,
+      "dimensions": [
+        1.32,
+        0.53,
+        2.74
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_recessed_small_02",
+      "mesh": "Cube.323",
+      "vertices": 443,
+      "triangles": 712,
+      "dimensions": [
+        2.94,
+        0.53,
+        3.621
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_garage",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_window_small_01",
+      "mesh": "Cube.274",
+      "vertices": 651,
+      "triangles": 1098,
+      "dimensions": [
+        2.91,
+        0.235,
+        3.216
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_02",
+      "mesh": "Cube.322",
+      "vertices": 651,
+      "triangles": 1098,
+      "dimensions": [
+        4.23,
+        0.235,
+        3.216
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_window_small_03",
+      "mesh": "Cube.294",
+      "vertices": 613,
+      "triangles": 1026,
+      "dimensions": [
+        2.91,
+        0.235,
+        3.216
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_04",
+      "mesh": "Cube.307",
+      "vertices": 613,
+      "triangles": 1026,
+      "dimensions": [
+        4.23,
+        0.235,
+        3.216
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_window_small_05",
+      "mesh": "Cube.298",
+      "vertices": 575,
+      "triangles": 954,
+      "dimensions": [
+        2.91,
+        0.235,
+        3.236
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_06",
+      "mesh": "Cube.313",
+      "vertices": 575,
+      "triangles": 954,
+      "dimensions": [
+        4.23,
+        0.235,
+        3.236
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "door_window_small_07",
+      "mesh": "Cube.302",
+      "vertices": 547,
+      "triangles": 890,
+      "dimensions": [
+        2.91,
+        0.235,
+        3.236
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_brick_doors",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "door_window_small_08",
+      "mesh": "Cube.318",
+      "vertices": 547,
+      "triangles": 890,
+      "dimensions": [
+        4.23,
+        0.235,
+        3.236
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_brick_doors"
+      ]
+    },
+    {
+      "object": "wall_door_centered_large_01",
+      "mesh": "Cube.040",
+      "vertices": 438,
+      "triangles": 744,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_centered_small_01",
+      "mesh": "Cube.018",
+      "vertices": 499,
+      "triangles": 864,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_centered_small_02",
+      "mesh": "Cube.252",
+      "vertices": 499,
+      "triangles": 864,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_garage_centered_01",
+      "mesh": "Plane.007",
+      "vertices": 943,
+      "triangles": 1692,
+      "dimensions": [
+        6.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_garage_door_01",
+      "mesh": "Plane.003",
+      "vertices": 1076,
+      "triangles": 1808,
+      "dimensions": [
+        6.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_garage_door_02",
+      "mesh": "Plane.001",
+      "vertices": 1076,
+      "triangles": 1808,
+      "dimensions": [
+        6.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_garage_double_01",
+      "mesh": "Plane.018",
+      "vertices": 1261,
+      "triangles": 2232,
+      "dimensions": [
+        9.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_recessed_large_01",
+      "mesh": "Plane.126",
+      "vertices": 737,
+      "triangles": 1212,
+      "dimensions": [
+        3.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_recessed_small_01",
+      "mesh": "Plane.063",
+      "vertices": 758,
+      "triangles": 1268,
+      "dimensions": [
+        3.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_recessed_small_02",
+      "mesh": "Plane.028",
+      "vertices": 758,
+      "triangles": 1268,
+      "dimensions": [
+        3.0,
+        0.26,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_01",
+      "mesh": "Cube.273",
+      "vertices": 515,
+      "triangles": 860,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_02",
+      "mesh": "Cube.320",
+      "vertices": 515,
+      "triangles": 860,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_03",
+      "mesh": "Cube.293",
+      "vertices": 518,
+      "triangles": 872,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_04",
+      "mesh": "Cube.305",
+      "vertices": 518,
+      "triangles": 872,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_05",
+      "mesh": "Cube.297",
+      "vertices": 521,
+      "triangles": 884,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_06",
+      "mesh": "Cube.310",
+      "vertices": 521,
+      "triangles": 884,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_07",
+      "mesh": "Cube.301",
+      "vertices": 525,
+      "triangles": 896,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_door_window_small_08",
+      "mesh": "Cube.315",
+      "vertices": 524,
+      "triangles": 896,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_pier_corner_01",
+      "mesh": "Plane.087",
+      "vertices": 175,
+      "triangles": 288,
+      "dimensions": [
+        0.3,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_pier_corner_02",
+      "mesh": "Plane.099",
+      "vertices": 125,
+      "triangles": 192,
+      "dimensions": [
+        0.28,
+        0.28,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_pier_standard_01",
+      "mesh": "Plane.172",
+      "vertices": 125,
+      "triangles": 192,
+      "dimensions": [
+        0.3,
+        0.08,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_large_01",
+      "mesh": "Cube.001",
+      "vertices": 1225,
+      "triangles": 2304,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_large_02",
+      "mesh": "Cube.007",
+      "vertices": 1225,
+      "triangles": 2304,
+      "dimensions": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_small_01",
+      "mesh": "Cube.008",
+      "vertices": 825,
+      "triangles": 1536,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_standard_corner_small_02",
+      "mesh": "Cube.009",
+      "vertices": 825,
+      "triangles": 1536,
+      "dimensions": [
+        2.0,
+        2.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_standard_standard_01",
+      "mesh": "Cube.023",
+      "vertices": 625,
+      "triangles": 1152,
+      "dimensions": [
+        3.0,
+        0.0,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_01",
+      "mesh": "Cube.216",
+      "vertices": 657,
+      "triangles": 1144,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_02",
+      "mesh": "Cube.215",
+      "vertices": 663,
+      "triangles": 1168,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_03",
+      "mesh": "Cube.218",
+      "vertices": 667,
+      "triangles": 1189,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_double_04",
+      "mesh": "Cube.217",
+      "vertices": 675,
+      "triangles": 1216,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_01",
+      "mesh": "Cube.442",
+      "vertices": 561,
+      "triangles": 968,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_02",
+      "mesh": "Cube.444",
+      "vertices": 645,
+      "triangles": 1108,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_03",
+      "mesh": "Cube.156",
+      "vertices": 627,
+      "triangles": 1112,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_04",
+      "mesh": "Cube.160",
+      "vertices": 694,
+      "triangles": 1220,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_05",
+      "mesh": "Cube.004",
+      "vertices": 930,
+      "triangles": 1612,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_large_06",
+      "mesh": "Cube.164",
+      "vertices": 865,
+      "triangles": 1508,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_01",
+      "mesh": "Cube.443",
+      "vertices": 609,
+      "triangles": 1076,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_02",
+      "mesh": "Cube.445",
+      "vertices": 685,
+      "triangles": 1200,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_03",
+      "mesh": "Cube.154",
+      "vertices": 639,
+      "triangles": 1148,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_04",
+      "mesh": "Cube.158",
+      "vertices": 708,
+      "triangles": 1244,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_05",
+      "mesh": "Cube.005",
+      "vertices": 880,
+      "triangles": 1536,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_medium_06",
+      "mesh": "Cube.162",
+      "vertices": 825,
+      "triangles": 1436,
+      "dimensions": [
+        3.0,
+        0.25,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_01",
+      "mesh": "Cube.352",
+      "vertices": 641,
+      "triangles": 1148,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_02",
+      "mesh": "Cube.116",
+      "vertices": 644,
+      "triangles": 1160,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_03",
+      "mesh": "Cube.178",
+      "vertices": 647,
+      "triangles": 1172,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_centered_small_04",
+      "mesh": "Cube.174",
+      "vertices": 650,
+      "triangles": 1184,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_01",
+      "mesh": "Cube.237",
+      "vertices": 641,
+      "triangles": 1148,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_02",
+      "mesh": "Cube.232",
+      "vertices": 641,
+      "triangles": 1148,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_03",
+      "mesh": "Cube.236",
+      "vertices": 644,
+      "triangles": 1160,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_04",
+      "mesh": "Cube.233",
+      "vertices": 644,
+      "triangles": 1160,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_05",
+      "mesh": "Cube.239",
+      "vertices": 647,
+      "triangles": 1172,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_06",
+      "mesh": "Cube.234",
+      "vertices": 647,
+      "triangles": 1172,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_07",
+      "mesh": "Cube.238",
+      "vertices": 650,
+      "triangles": 1184,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_offset_small_08",
+      "mesh": "Cube.235",
+      "vertices": 650,
+      "triangles": 1184,
+      "dimensions": [
+        3.0,
+        0.2,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_01",
+      "mesh": "Cube.061",
+      "vertices": 496,
+      "triangles": 860,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_010",
+      "mesh": "Cube.024",
+      "vertices": 907,
+      "triangles": 1524,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_02",
+      "mesh": "Cube.069",
+      "vertices": 350,
+      "triangles": 576,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_03",
+      "mesh": "Cube.067",
+      "vertices": 352,
+      "triangles": 576,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_04",
+      "mesh": "Cube.088",
+      "vertices": 582,
+      "triangles": 948,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_05",
+      "mesh": "Cube.108",
+      "vertices": 584,
+      "triangles": 948,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_06",
+      "mesh": "Cube.021",
+      "vertices": 857,
+      "triangles": 1508,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_07",
+      "mesh": "Cube.056",
+      "vertices": 825,
+      "triangles": 1440,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_08",
+      "mesh": "Cube.052",
+      "vertices": 713,
+      "triangles": 1224,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_large_09",
+      "mesh": "Cube.090",
+      "vertices": 1019,
+      "triangles": 1740,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_01",
+      "mesh": "Cube.123",
+      "vertices": 574,
+      "triangles": 1016,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_010",
+      "mesh": "Cube.107",
+      "vertices": 911,
+      "triangles": 1548,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_02",
+      "mesh": "Cube.124",
+      "vertices": 500,
+      "triangles": 864,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_03",
+      "mesh": "Cube.110",
+      "vertices": 500,
+      "triangles": 864,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_04",
+      "mesh": "Cube.135",
+      "vertices": 690,
+      "triangles": 1164,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_05",
+      "mesh": "Cube.105",
+      "vertices": 690,
+      "triangles": 1164,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_06",
+      "mesh": "Cube.121",
+      "vertices": 821,
+      "triangles": 1448,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_07",
+      "mesh": "Cube.125",
+      "vertices": 825,
+      "triangles": 1440,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_08",
+      "mesh": "Cube.111",
+      "vertices": 747,
+      "triangles": 1296,
+      "dimensions": [
+        3.0,
+        0.17,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "wall_window_tall_small_09",
+      "mesh": "Cube.138",
+      "vertices": 989,
+      "triangles": 1692,
+      "dimensions": [
+        3.0,
+        0.3,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_brick"
+      ]
+    },
+    {
+      "object": "window_centered_double_01",
+      "mesh": "Cube.221",
+      "vertices": 592,
+      "triangles": 1048,
+      "dimensions": [
+        2.41,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_02",
+      "mesh": "Cube.222",
+      "vertices": 516,
+      "triangles": 904,
+      "dimensions": [
+        2.41,
+        0.217,
+        1.377
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_03",
+      "mesh": "Cube.219",
+      "vertices": 440,
+      "triangles": 760,
+      "dimensions": [
+        2.41,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_double_04",
+      "mesh": "Cube.220",
+      "vertices": 384,
+      "triangles": 632,
+      "dimensions": [
+        2.41,
+        0.217,
+        0.657
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_01",
+      "mesh": "Cube.745",
+      "vertices": 552,
+      "triangles": 1022,
+      "dimensions": [
+        2.22,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_02",
+      "mesh": "Cube.464",
+      "vertices": 529,
+      "triangles": 947,
+      "dimensions": [
+        2.1,
+        0.217,
+        1.625
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_03",
+      "mesh": "Cube.504",
+      "vertices": 356,
+      "triangles": 638,
+      "dimensions": [
+        2.22,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_large_04",
+      "mesh": "Cube.439",
+      "vertices": 349,
+      "triangles": 605,
+      "dimensions": [
+        2.1,
+        0.217,
+        0.88
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_medium_01",
+      "mesh": "Cube.741",
+      "vertices": 404,
+      "triangles": 734,
+      "dimensions": [
+        1.56,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_medium_02",
+      "mesh": "Cube.243",
+      "vertices": 396,
+      "triangles": 682,
+      "dimensions": [
+        1.4,
+        0.217,
+        1.625
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_medium_03",
+      "mesh": "Cube.590",
+      "vertices": 280,
+      "triangles": 494,
+      "dimensions": [
+        1.56,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_medium_04",
+      "mesh": "Cube.375",
+      "vertices": 267,
+      "triangles": 454,
+      "dimensions": [
+        1.4,
+        0.217,
+        0.88
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_01",
+      "mesh": "Cube.726",
+      "vertices": 296,
+      "triangles": 524,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_02",
+      "mesh": "Cube.750",
+      "vertices": 258,
+      "triangles": 452,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.377
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_03",
+      "mesh": "Cube.139",
+      "vertices": 220,
+      "triangles": 380,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_centered_small_04",
+      "mesh": "Cube.225",
+      "vertices": 192,
+      "triangles": 316,
+      "dimensions": [
+        0.91,
+        0.217,
+        0.657
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_01",
+      "mesh": "Cube.250",
+      "vertices": 296,
+      "triangles": 524,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_02",
+      "mesh": "Cube.230",
+      "vertices": 296,
+      "triangles": 524,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.745
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_03",
+      "mesh": "Cube.251",
+      "vertices": 258,
+      "triangles": 452,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.377
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_04",
+      "mesh": "Cube.231",
+      "vertices": 258,
+      "triangles": 452,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.377
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_05",
+      "mesh": "Cube.248",
+      "vertices": 220,
+      "triangles": 380,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_06",
+      "mesh": "Cube.228",
+      "vertices": 220,
+      "triangles": 380,
+      "dimensions": [
+        0.91,
+        0.217,
+        1.015
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_07",
+      "mesh": "Cube.249",
+      "vertices": 192,
+      "triangles": 316,
+      "dimensions": [
+        0.91,
+        0.217,
+        0.657
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_offset_small_08",
+      "mesh": "Cube.229",
+      "vertices": 192,
+      "triangles": 316,
+      "dimensions": [
+        0.91,
+        0.217,
+        0.657
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_large_01",
+      "mesh": "Cube.050",
+      "vertices": 659,
+      "triangles": 1164,
+      "dimensions": [
+        2.836,
+        0.268,
+        2.02
+      ],
+      "materials": [
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_windows",
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_large_010",
+      "mesh": "Cube.033",
+      "vertices": 52,
+      "triangles": 58,
+      "dimensions": [
+        3.0,
+        0.173,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_large_02",
+      "mesh": "Cube.070",
+      "vertices": 896,
+      "triangles": 1632,
+      "dimensions": [
+        2.0,
+        0.067,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "window_tall_large_03",
+      "mesh": "Cube.068",
+      "vertices": 752,
+      "triangles": 1306,
+      "dimensions": [
+        3.0,
+        0.173,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01",
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_large_04",
+      "mesh": "Cube.091",
+      "vertices": 908,
+      "triangles": 1557,
+      "dimensions": [
+        2.0,
+        0.067,
+        2.625
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_large_05",
+      "mesh": "Cube.003",
+      "vertices": 708,
+      "triangles": 1183,
+      "dimensions": [
+        3.0,
+        0.173,
+        2.625
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01",
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_large_06",
+      "mesh": "Cube.095",
+      "vertices": 87,
+      "triangles": 140,
+      "dimensions": [
+        2.836,
+        0.268,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_large_08",
+      "mesh": "Cube.044",
+      "vertices": 52,
+      "triangles": 58,
+      "dimensions": [
+        3.0,
+        0.173,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_small_01",
+      "mesh": "Cube.136",
+      "vertices": 446,
+      "triangles": 764,
+      "dimensions": [
+        2.036,
+        0.268,
+        2.02
+      ],
+      "materials": [
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_windows",
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_small_010",
+      "mesh": "Cube.109",
+      "vertices": 52,
+      "triangles": 58,
+      "dimensions": [
+        2.0,
+        0.173,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_small_02",
+      "mesh": "Cube.130",
+      "vertices": 576,
+      "triangles": 1024,
+      "dimensions": [
+        1.347,
+        0.067,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "window_tall_small_03",
+      "mesh": "Cube.112",
+      "vertices": 504,
+      "triangles": 842,
+      "dimensions": [
+        2.0,
+        0.173,
+        3.0
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01",
+        "modular_factory_facade_windows_glass",
+        "modular_factory_facade_windows"
+      ]
+    },
+    {
+      "object": "window_tall_small_04",
+      "mesh": "Cube.140",
+      "vertices": 605,
+      "triangles": 1002,
+      "dimensions": [
+        1.347,
+        0.067,
+        2.625
+      ],
+      "materials": [
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_small_05",
+      "mesh": "Cube.106",
+      "vertices": 493,
+      "triangles": 788,
+      "dimensions": [
+        2.0,
+        0.173,
+        2.625
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01",
+        "modular_factory_facade_windows",
+        "modular_factory_facade_windows_glass"
+      ]
+    },
+    {
+      "object": "window_tall_small_06",
+      "mesh": "Cube.152",
+      "vertices": 74,
+      "triangles": 116,
+      "dimensions": [
+        2.036,
+        0.268,
+        0.152
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    },
+    {
+      "object": "window_tall_small_08",
+      "mesh": "Cube.113",
+      "vertices": 52,
+      "triangles": 58,
+      "dimensions": [
+        2.0,
+        0.173,
+        0.75
+      ],
+      "materials": [
+        "modular_factory_facade_trim_01"
+      ]
+    }
+  ],
+  "note": "Mesh object/data counts are not counts of complete, visually unique buildings."
+}
