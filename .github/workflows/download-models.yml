@@ -22,6 +22,7 @@ on:
         default: 1k
 permissions:
   contents: write
+  actions: read
 jobs:
   download:
     runs-on: ubuntu-latest
