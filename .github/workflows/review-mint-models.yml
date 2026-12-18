@@ -1,0 +1,51 @@
+name: Prepare Mint model reviews
+on:
+  push:
+    branches: ['arena/f07d8afa-open-world-car-shop']
+    paths: ['.github/workflows/review-mint-models.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: mint-building-candidates-all
+          run-id: 50383994294
+          github-token: ${{ github.token }}
+          path: /tmp/mint-candidates
+      - name: Build preview sheets and metadata
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          import json, pathlib, urllib.request, io, time
+          root=pathlib.Path('/tmp/mint-candidates'); out=pathlib.Path('reports/mint-review');out.mkdir(parents=True,exist_ok=True)
+          data=json.loads((root/'manifest.json').read_text())
+          (out/'manifest.json').write_text(json.dumps(data,indent=2)+'\n')
+          for category in ('houses','shops','apartments','warehouses'):
+            items=[x for x in data['assets'] if x['category']==category]
+            for offset in range(0,len(items),24):
+              subset=items[offset:offset+24]; w,h=240,185
+              canvas=Image.new('RGB',(w*4,h*6),'white'); draw=ImageDraw.Draw(canvas)
+              for i,item in enumerate(subset):
+                x=(i%4)*w; y=(i//4)*h; slug=item['slug']
+                try:
+                  req=urllib.request.Request('https://mint.gg/free-3d-models/'+slug+'.webp',headers={'User-Agent':'OpenRoadsAssetResearch/1.0'})
+                  with urllib.request.urlopen(req,timeout=30) as r: img=Image.open(io.BytesIO(r.read(2000000))).convert('RGB')
+                  img.thumbnail((w-8,145)); canvas.paste(img,(x+(w-img.width)//2,y))
+                except Exception as e: draw.text((x+5,y+40),'PREVIEW UNAVAILABLE',fill='red')
+                label=slug[:34];draw.text((x+5,y+148),str(offset+i+1)+'. '+label,fill='black')
+                if len(slug)>34: draw.text((x+5,y+162),slug[34:68],fill='black')
+              canvas.save(out/f'{category}-{offset//24+1}.jpg',quality=75,optimize=True)
+          PY
+      - name: Publish lightweight review files
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add reports/mint-review
+          git diff --cached --quiet || { git commit -m 'Prepare Mint building review sheets [skip ci]'; git push origin HEAD:arena/f07d8afa-open-world-car-shop; }
