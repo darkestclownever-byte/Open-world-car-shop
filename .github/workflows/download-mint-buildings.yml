@@ -35,7 +35,7 @@ jobs:
           cat mint-run.log
           cat mint-run.log >> "$GITHUB_STEP_SUMMARY"
           if [ "$status" -ne 0 ]; then
-            echo "::error::$(tail -n 1 mint-run.log | cut -c1-500)"
+            echo "::error::$(grep -m 1 -E 'Skipped|Could not' mint-run.log | cut -c1-500)"
           fi
           exit "$status"
       - name: Upload staged models and report
