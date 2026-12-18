@@ -18,7 +18,7 @@ permissions:
 jobs:
   stage:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,10 +30,20 @@ jobs:
           LIMIT: ${{ inputs.limit || '20' }}
         run: |
           set +e
-          python3 scripts/download_mint_buildings.py --download --start "$OFFSET" --limit "$LIMIT" > mint-run.log 2>&1
+          python3 scripts/download_mint_buildings.py > mint-run.log 2>&1
           status=$?
+          if [ "$status" -eq 0 ]; then
+            # One fixed plan for all batches avoids shifts in a changing catalog.
+            for offset in $(seq 0 20 200); do
+              python3 scripts/download_mint_buildings.py --download --plan-file downloads/mint-buildings/plan.json --start "$offset" --limit 20 >> mint-run.log 2>&1 || status=1
+            done
+          fi
           cat mint-run.log
           cat mint-run.log >> "$GITHUB_STEP_SUMMARY"
+          if [ -f downloads/mint-buildings/manifest.json ]; then
+            RESULT=$(python3 -c "import json;d=json.load(open('downloads/mint-buildings/manifest.json'));print(str(len(d['assets']))+' downloaded; '+str(len(d['failures']))+' skipped/errors')")
+            echo "::notice::$RESULT"
+          fi
           if [ "$status" -ne 0 ]; then
             echo "::error::$(grep -m 1 -E 'Skipped|Could not' mint-run.log | cut -c1-500)"
           fi
@@ -42,7 +52,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: mint-building-candidates-${{ inputs.start }}
+          name: mint-building-candidates-all
           path: downloads/mint-buildings/
           if-no-files-found: warn
           retention-days: 7
