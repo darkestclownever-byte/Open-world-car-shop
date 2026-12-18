@@ -4,15 +4,6 @@ on:
     branches: ['arena/f07d8afa-open-world-car-shop']
     paths: ['.github/workflows/download-mint-buildings.yml', 'scripts/download_mint_buildings.py']
   workflow_dispatch:
-    inputs:
-      start:
-        description: Candidate offset (0, 20, 40, ...)
-        required: true
-        default: '0'
-      limit:
-        description: Maximum files (1–20)
-        required: true
-        default: '20'
 permissions:
   contents: read
 jobs:
@@ -25,9 +16,6 @@ jobs:
         with:
           python-version: '3.12'
       - name: Plan and stage candidates
-        env:
-          OFFSET: ${{ inputs.start || '0' }}
-          LIMIT: ${{ inputs.limit || '20' }}
         run: |
           set +e
           python3 scripts/download_mint_buildings.py > mint-run.log 2>&1
