@@ -37,7 +37,10 @@ def safe_url(url):
 
 class MintRedirect(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
-        safe_url(newurl)
+        try:
+            safe_url(newurl)
+        except ValueError as exc:
+            raise ValueError('Blocked redirect host: ' + (urlparse(newurl).hostname or '<none>')) from exc
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 

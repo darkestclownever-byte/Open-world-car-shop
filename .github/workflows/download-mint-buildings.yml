@@ -2,7 +2,7 @@ name: Stage Mint building candidates
 on:
   push:
     branches: ['arena/f07d8afa-open-world-car-shop']
-    paths: ['.github/workflows/download-mint-buildings.yml']
+    paths: ['.github/workflows/download-mint-buildings.yml', 'scripts/download_mint_buildings.py']
   workflow_dispatch:
     inputs:
       start:
