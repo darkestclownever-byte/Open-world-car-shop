@@ -1,0 +1,68 @@
+{
+  "source": "3D_Building_Assets_Links.pdf supplied by user; links are leads, not verified unique assets",
+  "categories": {
+    "houses": {
+      "target": 96,
+      "collection": "https://mint.gg/free-3d-models/collection/residential-buildings/realistic",
+      "individual": [
+        "1-kanal-house",
+        "10-marla-house",
+        "30x40-house",
+        "5-marla-house",
+        "african-village-house",
+        "ancient-egyptian-house"
+      ]
+    },
+    "shops": {
+      "target": 65,
+      "collection": "https://mint.gg/free-3d-models/collection/shops-and-cafes/realistic",
+      "individual": [
+        "antique-shop-storefront",
+        "barber-shop-building",
+        "bookstore-storefront",
+        "brick-bakery-shop",
+        "butcher-shop-building",
+        "convenience-store-building",
+        "corner-grocery-store"
+      ]
+    },
+    "apartments": {
+      "target": 30,
+      "collection": "https://mint.gg/free-3d-models/collection/apartment-buildings/realistic",
+      "individual": [
+        "abandoned-apartment-building",
+        "apartment-building-cutaway",
+        "apartment-tower-block",
+        "art-deco-apartment-building",
+        "brick-apartment-building"
+      ]
+    },
+    "warehouses": {
+      "target": 24,
+      "collection": "https://mint.gg/free-3d-models/collection/warehouses-factories-plants",
+      "individual": [
+        "abandoned-warehouse-building",
+        "aircraft-hangar",
+        "brick-textile-mill",
+        "car-mechanic-workshop",
+        "industrial-metal-warehouse"
+      ]
+    }
+  },
+  "notes": "PDF targets 96/65/30/24; candidates require manual visual and rights review. Collection membership does not prove suitability or visual uniqueness.",
+  "other_library_and_search_links": [
+    "https://sketchfab.com/search?features=downloadable&q=building&type=models",
+    "https://sketchfab.com/search?features=downloadable&q=house&type=models",
+    "https://sketchfab.com/search?features=downloadable&q=shop&type=models",
+    "https://sketchfab.com/search?features=downloadable&q=apartment&type=models",
+    "https://sketchfab.com/search?features=downloadable&q=warehouse&type=models",
+    "https://sketchfab.com/search?features=downloadable&q=indian%20building&type=models",
+    "https://www.cgtrader.com/free-3d-models",
+    "https://free3d.com/3d-models/building",
+    "https://www.blenderkit.com/",
+    "https://polyhaven.com/models",
+    "https://kenney.nl/assets",
+    "https://quaternius.com/",
+    "https://opengameart.org/"
+  ]
+}
