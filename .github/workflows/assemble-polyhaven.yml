@@ -24,7 +24,7 @@ jobs:
       - name: Install Blender
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq blender
+          sudo apt-get install -y -qq blender python3-numpy
       - name: Assemble selected buildings
         run: |
           if ! blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python scripts/build_polyhaven_landmarks.py -- /tmp/polyhaven-models public/models/unique-buildings > /tmp/blender-build.log 2>&1; then
