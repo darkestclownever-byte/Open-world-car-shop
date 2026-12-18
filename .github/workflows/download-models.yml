@@ -1,0 +1,53 @@
+name: Download Poly Haven models
+on:
+  push:
+    paths:
+      - 'scripts/download_polyhaven.py'
+      - '.github/workflows/download-models.yml'
+  workflow_dispatch:
+    inputs:
+      asset_ids:
+        description: 'Comma-separated Poly Haven model IDs (max 20)'
+        required: true
+        default: 'modular_urban_apartments_facade,modular_factory_facade'
+      model_format:
+        description: 'Source model format'
+        type: choice
+        options: [blend, fbx, gltf]
+        default: blend
+      resolution:
+        description: 'Texture resolution'
+        type: choice
+        options: [1k, 2k, 4k, 8k]
+        default: 1k
+permissions:
+  contents: read
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download selected models
+        env:
+          ASSET_IDS: ${{ inputs.asset_ids || 'modular_urban_apartments_facade,modular_factory_facade' }}
+          MODEL_FORMAT: ${{ inputs.model_format || 'blend' }}
+          RESOLUTION: ${{ inputs.resolution || '1k' }}
+        run: |
+          python3 - <<'PY'
+          import os, subprocess, sys
+          ids = [x.strip() for x in os.environ['ASSET_IDS'].split(',') if x.strip()]
+          if not ids:
+              sys.exit('At least one asset ID is required')
+          sys.exit(subprocess.call([sys.executable, 'scripts/download_polyhaven.py', *ids, '--format', os.environ['MODEL_FORMAT'], '--resolution', os.environ['RESOLUTION']]))
+          PY
+      - name: Upload files for review
+        uses: actions/upload-artifact@v4
+        with:
+          name: polyhaven-models
+          path: downloads/polyhaven/
+          if-no-files-found: error
+          retention-days: 7

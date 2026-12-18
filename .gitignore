@@ -13,3 +13,6 @@ android/local.properties
 
 # Local tools and downloads
 .cache/
+
+# External model downloads are reviewed before inclusion
+downloads/
