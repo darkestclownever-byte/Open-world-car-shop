@@ -1,0 +1,15 @@
+Open Roads — third-party asset credits
+
+Car Concept: © 2024 Darmstadt Graphics Group GmbH; model and textures by Eric Chadwick, based on a public-domain concept by Unity Fan. Licensed CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ . Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept . Meshes simplified for this project with glTF-Transform. Contains Khronos Group logos; these remain Khronos trademarks and their inclusion is not an endorsement.
+
+Building1 (Building_Small_1), building2 (Building_Medium_2): Quaternius, Downtown City MegaKit, CC0 1.0, https://quaternius.itch.io/downtown-city-megakit . Retrieved via https://github.com/anshaneja5/skyline-run . Meshes simplified for this project. Trees 1–3: Quaternius, Stylized Nature MegaKit, CC0 1.0, https://quaternius.itch.io/stylized-nature-megakit , via the same mirror; meshes simplified for this project.
+
+Street lamp: street_lamp_01 by Poly Haven, CC0 1.0, https://polyhaven.com/a/street_lamp_01 . Geometry processed and obtained from https://github.com/openzigs/onyourleft .
+
+Grass: Dark grass by qubodup, based on work by Blender Foundation and Lamoot, CC BY 3.0. Copyright 2009 Blender Foundation and Lamoot; copyright 2010 qubodup. https://opengameart.org/content/dark-grass . Resized and recompressed. Asphalt textures by ambientCG, CC0 1.0; resized and recompressed. Other models by Kayque Rotondo, CC0 1.0, https://github.com/kayquer/kit-cidade-lowpoly .
+
+Landscape: generated_fir_a-middle and generated_oak_a-middle, generated with EZ-Tree, CC0 output from https://github.com/openzigs/onyourleft . Boulder_01 by Poly Haven, CC0, https://polyhaven.com/a/boulder_01 , optimized GLB from On Your Left. Basis Universal transcoder (Apache 2.0) is bundled with Three.js. Runtime sound effects are synthesized.
+
+Traffic and characters: Vinish.Dev (https://vinish.dev/free-3d-models/realistic-cars and https://vinish.dev/free-3d-models/people), CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Cars modified by Gyrusk for RHD and Indian plates; simplified and texture-resized again for this game. People may be tinted/scaled. Full model-level source and changes: /models/traffic/CREDITS.txt and /models/people/CREDITS.txt.
+Traffic: Mint models (https://mint.gg/free-3d-models/), CC0 1.0, simplified and texture-resized; credits in /models/traffic/CREDITS.txt.
+Workshop: Scitizia Parts 64 by Kayque Rotondo https://github.com/kayquer/scitizia-pecas-64 CC0 1.0, and wheel by Kenney (Car Kit) CC0, obtained via https://github.com/Touhid-HZ/shooter-asset-library. These models are illustrative, not manufacturer-specific replacements.

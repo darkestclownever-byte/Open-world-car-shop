@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {MINIMAP_SPAN,minimapPoint,minimapMarker} from '../src/minimap.js';
+test('minimap shows 400 metres centered on the player',()=>{const c={x:2345,z:-120};assert.equal(MINIMAP_SPAN,400);assert.deepEqual(minimapPoint(c,c),{x:80,y:80});assert.deepEqual(minimapPoint({x:c.x+200,z:c.z-200},c),{x:160,y:0});assert.deepEqual(minimapPoint({x:c.x-200,z:c.z+200},c),{x:0,y:160})});
+test('off-screen target is clamped to minimap edge',()=>{const m=minimapMarker({x:1000,z:0},{x:0,z:0});assert.equal(m.offscreen,true);assert.equal(m.x,152);assert.equal(m.y,80)});

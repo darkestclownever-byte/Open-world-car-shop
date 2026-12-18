@@ -1,0 +1,3 @@
+*_stock.glb: Scitizia Parts 64 by Kayque Rotondo, CC0 1.0 https://github.com/kayquer/scitizia-pecas-64 . Simplified, 64-bit-style game parts with generic game dimensions, not certified or vehicle-specific parts.
+wheel-kenney.glb: Kenney, Car Kit, CC0 1.0, via https://github.com/Touhid-HZ/shooter-asset-library/blob/main/ATTRIBUTION.md .
+The remaining engine, steering, glass and bucket representations are simple procedurally-created props. No affiliation with any vehicle manufacturer is implied.

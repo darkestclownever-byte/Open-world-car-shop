@@ -1,0 +1,5 @@
+Grass texture: "Dark grass" / grasslight-big by qubodup, based on work by the Blender Foundation and Lamoot. Copyright 2009 Blender Foundation, copyright 2009 Lamoot, copyright 2010 qubodup. CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Source: https://opengameart.org/content/dark-grass
+This is the modified Three.js example version, resized and recompressed for this game: https://github.com/mrdoob/three.js/tree/dev/examples/textures/terrain
+
+Asphalt color and normal textures: ambientCG, via https://github.com/itz019/tls-textures. CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/. Resized and recompressed for this game.
